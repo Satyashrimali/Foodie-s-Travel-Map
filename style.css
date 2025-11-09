@@ -1,0 +1,96 @@
+body {
+  margin: 0;
+  background: #0b0c10;
+  color: #e7e9ee;
+  font-family: Arial, sans-serif;
+}
+
+/* Header */
+.top {
+  text-align: center;
+  padding: 20px 0;
+}
+.logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+}
+.badge {
+  width: 45px;
+  height: 45px;
+  background: #ff6148;
+  color: #111;
+  font-weight: 700;
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+}
+.tag {
+  margin-top: 6px;
+  color: #9aa3b2;
+}
+
+/* Tabs */
+.tabs {
+  width: 90%;
+  margin: auto;
+  text-align: center;
+}
+.tabs input { display: none; }
+.tabs label {
+  padding: 10px 16px;
+  background: #151a22;
+  border-radius: 20px;
+  margin: 4px;
+  display: inline-block;
+  cursor: pointer;
+}
+.tabs input:checked + label {
+  background: #ff6148;
+  color: #111;
+}
+
+/* Tab content panels */
+.tab-content {
+  display: none;
+  margin-top: 30px;
+}
+#t1:checked ~ #c1,
+#t2:checked ~ #c2,
+#t3:checked ~ #c3 {
+  display: block;
+}
+
+/* GRID — Food Cards */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 16px;
+  margin: 20px auto;
+  max-width: 900px;
+}
+.card {
+  background: #151a22;
+  padding: 16px;
+  border-radius: 14px;
+  text-align: center;
+}
+.pic {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+/* Flexbox — Wine Options */
+.wine-box {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+.wine-box label {
+  background: #151a22;
+  padding: 8px 14px;
+  border-radius: 14px;
+  cursor: pointer;
+}
